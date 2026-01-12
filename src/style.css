@@ -13,6 +13,12 @@ html {
 
   --imp-text-color: #c770f0;
 }
+.circle-image {
+  width: 350px;
+  height: 350px;
+  border-radius: 80%;
+  object-fit: cover;
+}
 
 .purple {
   color: var(--imp-text-color) !important;

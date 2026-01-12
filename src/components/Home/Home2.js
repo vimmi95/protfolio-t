@@ -1,6 +1,6 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import myImg from "../../Assets/avatar.svg";
+import myImg from "../../Assets/avatar.jpeg";
 import Tilt from "react-parallax-tilt";
 
 function Home2() {
@@ -13,43 +13,63 @@ function Home2() {
               LET ME <span className="purple"> INTRODUCE </span> MYSELF
             </h1>
             <p className="home-about-body">
-              I’m a Software Engineer who loves transforming ideas into
-              reliable, scalable products. Over time, I’ve explored several
-              technologies and found my passion in building high-performance
-              systems and intuitive user experiences.
+              I’m a backend-focused Full-Stack Developer with over 4 years 
+              of experience turning complex requirements into secure, scalable web applications. 
+              Over the years, I’ve worked across a wide range of projects and discovered a strong 
+              passion for building reliable backend systems that integrate seamlessly with modern
+              frontend experiences.
               <br />
               <br />
-              I’m proficient in
+              I primarily work with
               <i>
                 <b className="purple">
                   {" "}
-                  JavaScript, C++, Rust, Node.js, and Java{" "}
+                  PHP (Laravel, Core PHP) and JavaScript{" "}
                 </b>
               </i>
-              — and I enjoy working across both backend and frontend stacks.
-              <br />
-              <br />
-              My key areas of interest include developing
+              — and I’m comfortable building both backend services and frontend interfaces using
               <i>
                 <b className="purple">
                   {" "}
-                  Web Applications, Blockchain Solutions,{" "}
+                  React.js and Next.js.{" "}
                 </b>
               </i>
-              and exploring new ways to bridge on-chain and off-chain systems.
-              <br />
-              <br />
-              Whenever possible, I love building projects with
-              <b className="purple"> Node.js </b> and modern frameworks like{" "}
+              I enjoy designing and consuming
+                <i>
+                <b className="purple">
+                  {" "}
+                   REST APIs
+                </b>
+              </i>, working with
               <i>
-                <b className="purple">React.js</b> and{" "}
-                <b className="purple">Next.js</b>.
+                <b className="purple">
+                  {" "}
+                    headless CMS setups
+                </b>
+              </i>, and ensuring smooth data flow between systems.
+              <br />
+              <br />
+              I’m particularly interested in
+              <i>
+                <b className="purple">
+                  {" "}
+                  API development, cloud-based systems, and performance optimization  {" "}
+                </b>
               </i>
-            </p>
+              and I enjoy using 
+               <i>
+                <b className="purple">
+                  {" "}
+                  AWS and modern DevOps tools
+                </b>
+              </i> to deliver reliable, production-ready applications.
+              <br />
+              <br />
+              </p>
           </Col>
           <Col md={4} className="myAvtar">
             <Tilt>
-              <img src={myImg} className="img-fluid" alt="avatar" />
+              <img src={myImg} className="img-fluid circle-image" alt="avatar" />  
             </Tilt>
           </Col>
         </Row>

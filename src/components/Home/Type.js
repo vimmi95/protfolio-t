@@ -7,13 +7,14 @@ function Type() {
       options={{
         strings: [
           "Software Developer",
-          "Freelancer",
-          "MERN Stack Developer",
-          "Open Source Contributor",
+          "AWS-Powered Web Application Developer",
+          "REST API & Headless CMS Specialist",
+          "Experienced in OAuth/JWT Authentication",
+          "Performance-Driven Backend Engineer"
         ],
         autoStart: true,
         loop: true,
-        deleteSpeed: 50,
+        deleteSpeed: 40,
       }}
     />
   );
